@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aelion Drift — Chart the Veil</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">AELION DRIFT <span>survey cutter Kestrel-9</span></div>
+  <div class="meter"><label>FUEL</label><div class="bar"><i id="fuel-bar"></i></div><b id="fuel-num">100 / 100</b></div>
+  <div class="meter"><label>HULL</label><div class="bar"><i id="hull-bar"></i></div><b id="hull-num">100 / 100</b></div>
+  <div class="stat">CREDITS <b id="credits-num">45</b> cr</div>
+  <div class="stat">DATA <b id="data-num">0</b></div>
+  <div class="stat">ORE <b id="ore-num">0 / 12</b></div>
+  <div class="stat beacon">BEACONS <b id="beacon-num">0 / 5</b></div>
+  <div class="stat">FINDS <b id="find-num">0</b></div>
+  <div class="stat">DAY <b id="day-num">1</b></div>
+</header>
+<main>
+  <section id="stage">
+    <canvas id="game" width="900" height="800"></canvas>
+    <div id="prompt"></div>
+    <div id="station"></div>
+    <div id="overlay"></div>
+  </section>
+  <aside id="side">
+    <h2>EXPEDITION LOG</h2>
+    <div id="log"></div>
+    <div class="legend">
+      <h3>HOW TO CHART THE VEIL</h3>
+      <p><b>SPACE</b> scan pulse — reveals planets, anomalies, ore fields and beacons in range.</p>
+      <p><b>E</b> survey / mine / dock / relight a beacon when close.</p>
+      <p><b>Goal:</b> relight all <b>5 Lost Beacons</b>. Discoveries pay data and credits; ore sells at Meridian Relay; credits buy fuel, repairs and refits. Rocks tear the hull — boost with care.</p>
+    </div>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

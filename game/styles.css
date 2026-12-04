@@ -1,0 +1,45 @@
+/* Aelion Drift — deep-space navy interface, amber fuel, signal-cyan accents. */
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #02040c; color: #dfe9ff; font-family: system-ui, "Segoe UI", sans-serif; }
+#topbar { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; padding: 8px 14px; background: linear-gradient(90deg, #0a1730, #071022); border-bottom: 2px solid #2c4a7a; }
+.brand { font-weight: 800; letter-spacing: 2px; font-size: 19px; color: #fff; }
+.brand span { display: block; font-size: 10px; letter-spacing: 1px; color: #8ef2ff; font-weight: 600; }
+.meter { display: flex; align-items: center; gap: 7px; font-size: 12px; }
+.meter label { color: #9fc2ff; font-weight: 700; }
+.meter .bar { width: 110px; height: 12px; background: #12233f; border: 1px solid #2c4a7a; border-radius: 6px; overflow: hidden; }
+.meter .bar i { display: block; height: 100%; width: 100%; transition: width .2s; }
+.stat { font-size: 12px; color: #9fc2ff; font-weight: 600; }
+.stat b { color: #fff; font-size: 15px; }
+.stat.beacon b { color: #ffd94d; }
+main { display: flex; }
+#stage { position: relative; flex: 0 0 auto; }
+canvas#game { display: block; background: #040814; }
+#prompt { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); background: rgba(3,10,24,.88); border: 1px solid #57b6ff; color: #dff3ff; padding: 7px 14px; border-radius: 8px; font-size: 14px; font-weight: 600; pointer-events: none; white-space: nowrap; }
+#prompt:empty { display: none; }
+#side { flex: 1; min-width: 250px; padding: 12px 14px; background: #060d1e; border-left: 2px solid #2c4a7a; height: 800px; overflow-y: auto; }
+#side h2 { font-size: 13px; letter-spacing: 2px; color: #8ef2ff; margin: 2px 0 10px; }
+.log-entry { border-left: 3px solid #2c4a7a; padding: 6px 9px; margin-bottom: 8px; background: #0a1730; border-radius: 0 6px 6px 0; }
+.log-entry b { display: block; font-size: 12.5px; color: #fff; }
+.log-entry span { font-size: 12px; color: #b9c9e8; line-height: 1.45; }
+.log-entry.find { border-color: #c79bff; } .log-entry.find b { color: #e6d4ff; }
+.log-entry.good { border-color: #57ff8a; } .log-entry.good b { color: #aef2b0; }
+.legend { margin-top: 14px; border-top: 1px solid #2c4a7a; padding-top: 10px; font-size: 12.5px; color: #b9c9e8; line-height: 1.5; }
+.legend h3 { font-size: 12px; letter-spacing: 1px; color: #ffd94d; }
+#station { position: absolute; right: 14px; top: 14px; width: 308px; background: rgba(5,16,36,.96); border: 2px solid #57b6ff; border-radius: 10px; padding: 12px; display: none; }
+#station.open { display: block; }
+#station h2 { font-size: 15px; margin: 0 0 6px; color: #8ef2ff; }
+#station p { font-size: 12px; color: #b9c9e8; }
+#station button { display: block; width: 100%; text-align: left; margin: 6px 0; padding: 8px 10px; background: #0e2242; color: #eaf4ff; border: 1px solid #2c4a7a; border-radius: 7px; cursor: pointer; font-size: 12.5px; }
+#station button:hover:not(:disabled) { border-color: #ffd94d; }
+#station button:disabled { opacity: .42; cursor: default; }
+#station button em { float: right; color: #ffd94d; font-style: normal; font-weight: 700; }
+#overlay { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; background: rgba(2,6,16,.72); }
+#overlay.open { display: flex; }
+#overlay .card { max-width: 620px; background: rgba(6,17,38,.97); border: 2px solid #57b6ff; border-radius: 14px; padding: 28px 32px; text-align: center; }
+#overlay .kicker { color: #ffd94d; letter-spacing: 3px; font-size: 12px; font-weight: 800; }
+#overlay h1 { font-size: 42px; margin: 8px 0 10px; letter-spacing: 3px; }
+#overlay p { line-height: 1.6; color: #cfddf7; font-size: 15px; }
+#overlay .controls { font-size: 12.5px; color: #9fc2ff; }
+#overlay .hint { color: #ffd94d; font-weight: 700; }
+#overlay .stats { display: flex; gap: 18px; justify-content: center; margin: 14px 0; }
+#overlay .stats span { font-size: 12px; color: #9fc2ff; } #overlay .stats b { display: block; font-size: 22px; color: #fff; }
